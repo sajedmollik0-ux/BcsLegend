@@ -1,0 +1,83 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BcsLegend</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background: #4a90e2;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    nav ul {
+      display: flex;
+      justify-content: center;
+      list-style: none;
+      background: #333;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 20px;
+    }
+    footer {
+      text-align: center;
+      background: #4a90e2;
+      color: white;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to BcsLegend</h1>
+    <p>Your smart guide for BCS preparation</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#notes">📚 Notes</a></li>
+      <li><a href="#questions">📝 Practice Questions</a></li>
+      <li><a href="#tips">🎯 Exam Tips</a></li>
+    </ul>
+  </nav>
+
+  <section id="notes">
+    <h2>Subject-wise Notes</h2>
+    <p>Economics, Statistics, General Knowledge and more…</p>
+  </section>
+
+  <section id="questions">
+    <h2>Practice Questions</h2>
+    <p>MCQs and model tests will be added here.</p>
+  </section>
+
+  <section id="tips">
+    <h2>Exam Tips</h2>
+    <p>Smart strategies to crack BCS efficiently.</p>
+  </section>
+
+  <footer>
+    <p>© 2026 BcsLegend | Made by Sajed</p>
+  </footer>
+
+  <script>
+    console.log("Welcome to BcsLegend!");
+  </script>
+</body>
+</html>
